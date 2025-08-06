@@ -1,0 +1,22 @@
+# Python cache and logs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# IDE/editor configs
+.vscode/
+.idea/
+
+# Jupyter and PDFs
+*.ipynb
+*.pdf
+
+# Virtual environments (IMPORTANT)
+env/
+venv/
+query_system_env/
+
+# Env variables
+.env
